@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en">
   
 <head>
@@ -10,7 +9,10 @@
 </head>
 
 <body>
-
+  <div class = "personal">
+    <p>Dragons and Dungeons</p>
+    <p>Cathode Ray Terror</p>
+  </div>
   
 </body>
 
