@@ -9,5 +9,5 @@ h1{
 .personal{
 	display: flex;
     flex-direction: row;
-	flex-align: center;
+	align-items: center;
 }
