@@ -20,8 +20,12 @@ h1 {
 	font-size: 200%;
 }
 
-#CRT img {
+img {
 	border-radius: 5%;
 	border-style: solid;
 	border-color: black;
+}
+
+#DnD img{
+	
 }
