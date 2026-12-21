@@ -1,6 +1,9 @@
 body {
-	margin-top: 10%;
+	margin: 5%;
 	text-align: center;
+	background: #c3d4d1;
+	background: linear-gradient(0deg, rgba(195, 212, 209, 1) 0%, rgba(235, 249, 255, 1) 100%);
+	background-attachment: fixed;
 }
 
 h1 {
@@ -24,8 +27,4 @@ img {
 	border-radius: 5%;
 	border-style: solid;
 	border-color: black;
-}
-
-#DnD img{
-	
 }
